@@ -22,7 +22,7 @@ The development server opens at `http://localhost:3000` by default.
 
 ## Checks
 
-- `npm test` currently fails because the CRA test runner cannot resolve the installed `react-router-dom` package.
+- `npm test` runs the expense state and local storage checks.
 - `npm run build` creates a production build.
 
 ## Data and limits
